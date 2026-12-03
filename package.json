@@ -53,7 +53,7 @@
     "prismjs": "1.30.0",
     "purgecss": "7.0.2",
     "sass": "^1.63.3",
-    "terser": "^5.18.0"
+    "terser": "^5.51.3"
   },
   "main": "gulpfile.js",
   "scripts": {
