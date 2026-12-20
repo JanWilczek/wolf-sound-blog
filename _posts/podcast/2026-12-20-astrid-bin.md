@@ -31,8 +31,8 @@ What makes a musical interface feel right?
 
 * 🎧 [Spotify](https://open.spotify.com/episode/3tCJUBCtuTJ6PtREeWpFfA?si=rjZCZoVDSMiRljzJulTRTg)
 * 🎥 [YouTube](https://youtu.be/-ZrhYv5CU4s)
-* 🎧 [Apple Podcasts (iTunes) (TBA)](#)
-* 🎧 [TuneIn Radio (TBA)](#)
+* 🎧 [Apple Podcasts (iTunes)](https://podcasts.apple.com/pl/podcast/wolftalk-podcast-about-audio-programming-people-careers/id1595913701?i=1000808511646)
+* 🎧 [TuneIn Radio](http://tun.in/tN4QoG)
 
 [All podcast episodes.](/podcast)
 
