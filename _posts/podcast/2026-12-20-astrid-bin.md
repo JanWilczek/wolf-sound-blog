@@ -40,7 +40,15 @@ What makes a musical interface feel right?
 
 ## Introduction
 
-[Episode introduction]
+Astrid Bin is an interdisciplinary designer and researcher from the UK.
+
+She is a personality.
+
+And she has opinions: on UI, UX, AI, and coding.
+
+It's also the podcast episode when I laughed the hardest.
+
+Warning: the episode is explicit! 😱
 
 {% include 'podcast_cta' %}
 
@@ -48,14 +56,15 @@ What makes a musical interface feel right?
 
 From this episode, you will learn:
 
-- [Point 1]
-- [Point 2]
-- [Point 3]
+- How AI made UI/UX designers even more valuable (and how you can use it to your advantage)
+- Why my errors at playing the piano can actually make people enjoy my performance more
+- Simple design principles to make your plugin UIs (or your code) incredible
+- How to easily become a public speaking pro (it's actually hilarious how often people compliment Astrid's talks; listen for the secret)
 
-This episode was recorded on [Date].
+This episode was recorded on September 25, 2026.
 
-Audio post-production, mixing & mastering by [Audio engineer].
-Video editing by [Video Editor].
+Audio post-production, mixing & mastering by Sathira Tennakoon.
+Video editing by Vadzim Vezhnavets.
 
 ## References
 
