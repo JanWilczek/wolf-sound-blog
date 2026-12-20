@@ -25,14 +25,14 @@ discussion_id: 2026-12-20-astrid-bin
 
 What makes a musical interface feel right?
 
-{% include 'redcircle-podcast-player', redcircle_podcast_id: '[ID]' %}
+{% include 'redcircle-podcast-player', redcircle_podcast_id: '81476bdb-c2f0-4df0-856b-1abe354ec8e0' %}
 
 ## Listen on
 
-* 🎧 [Spotify]()
-* 🎥 [YouTube]()
-* 🎧 [Apple Podcasts (iTunes)]()
-* 🎧 [TuneIn Radio]()
+* 🎧 [Spotify](https://open.spotify.com/episode/3tCJUBCtuTJ6PtREeWpFfA?si=rjZCZoVDSMiRljzJulTRTg)
+* 🎥 [YouTube](https://youtu.be/-ZrhYv5CU4s)
+* 🎧 [Apple Podcasts (iTunes) (TBA)](#)
+* 🎧 [TuneIn Radio (TBA)](#)
 
 [All podcast episodes.](/podcast)
 
@@ -48,7 +48,7 @@ And she has opinions: on UI, UX, AI, and coding.
 
 It's also the podcast episode where I laughed the hardest.
 
-Warning: the episode is explicit! 😱
+⚠️ WARNING ⚠️ the episode is explicit! 😱
 
 {% include 'podcast_cta' %}
 
