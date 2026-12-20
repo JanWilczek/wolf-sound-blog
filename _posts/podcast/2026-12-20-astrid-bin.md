@@ -46,7 +46,7 @@ She is a personality.
 
 And she has opinions: on UI, UX, AI, and coding.
 
-It's also the podcast episode when I laughed the hardest.
+It's also the podcast episode where I laughed the hardest.
 
 Warning: the episode is explicit! 😱
 
